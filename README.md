@@ -80,3 +80,10 @@ Dockerfile
 docker_build.sh
 docker_run.sh
     Docker-related project files.
+
+## Additional Tutorial Notebook
+
+I also included a shorter API-focused notebook:
+
+```text
+notebooks/synthetic_data_vault.API.ipynb
